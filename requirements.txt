@@ -1,0 +1,16 @@
+langchain-openai==0.3.33 
+langchain-core==0.3.75 
+langchain-community==0.3.29  
+langchain-text-splitters==0.3.11 
+langchain==0.3.27 
+
+faiss_cpu==1.13.2
+tiktoken==0.7.0
+pandas==2.2.2
+tqdm==4.66.5
+python-dotenv==1.0.1
+openpyxl==3.1.5
+
+lancedb==0.13.0
+graphrag==0.3.6
+pyyaml==6.0.3
